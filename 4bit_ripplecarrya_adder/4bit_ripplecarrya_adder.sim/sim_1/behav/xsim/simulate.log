@@ -1,0 +1,6 @@
+Time resolution is 1 ps
+a=0000,b=0000,s= ,cout=0
+a=0011,b=0101,s=,cout=0
+a=1111,b=0001,s= ,cout=1
+a=1010,b=0101,s=,cout=0
+a=1111,b=1111,s=,cout=1

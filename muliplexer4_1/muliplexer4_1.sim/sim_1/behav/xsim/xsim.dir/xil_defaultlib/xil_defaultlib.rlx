@@ -1,0 +1,8 @@
+0.7
+2020.2
+Nov  7 2026
+01:28:33
+P:/behaviaomodel_com_ckts/muliplexer4_1/muliplexer4_1.sim/sim_1/behav/xsim/glbl.v,1789319833,verilog,,,,glbl,,,,,,,,
+P:/behaviaomodel_com_ckts/muliplexer4_1/muliplexer4_1.srcs/sim_1/new/testbench.v,1798099970,verilog,,,,testbench,,,C:/AMDDesignTools/2026.2/Vivado/data/rsb/busdef,,,,,
+P:/behaviaomodel_com_ckts/muliplexer4_1/muliplexer4_1.srcs/sources_1/new/mux4_1.v,1798096212,verilog,,P:/behaviaomodel_com_ckts/muliplexer4_1/muliplexer4_1.srcs/sim_1/new/testbench.v,,mux4_1,,,C:/AMDDesignTools/2026.2/Vivado/data/rsb/busdef,,,,,
+P:/behaviaomodel_com_ckts/multiplexer/multiplexer.srcs/sources_1/new/mux2_1.v,1798088048,verilog,,P:/behaviaomodel_com_ckts/muliplexer4_1/muliplexer4_1.srcs/sources_1/new/mux4_1.v,,mux2_1,,,C:/AMDDesignTools/2026.2/Vivado/data/rsb/busdef,,,,,
